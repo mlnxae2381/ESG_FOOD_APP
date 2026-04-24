@@ -1,0 +1,58 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables
+.env
+.env*.local
+api_key.txt
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native builds
+/frontend/ios/
+/frontend/android/
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# Debug logs
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Certificates
+*.pem
+
+# TypeScript
+*.tsbuildinfo
+
+# Nohup / background process logs
+nohup.out
+ngrok.out
+expo-qr.log
+expo.log
+
+# IDE
+.vscode/
+.idea/
+
+# Package lock (frontend)
+# frontend/package-lock.json
